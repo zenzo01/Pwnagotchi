@@ -119,6 +119,7 @@ This project significantly improved my understanding of wireless security, embed
 
 ## 🎥 Demonstration Video
 
+https://github.com/user-attachments/assets/b9c651c9-ae00-4b8f-b036-56fe36905288
 
-https://github.com/user-attachments/assets/f8fa9935-8914-4738-a6db-e6eeed572659
+
 
